@@ -1,0 +1,25 @@
+li {
+    list-style: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.container .card {
+    width: 300px;
+    padding: 15px;
+    border: 1px solid #ccc; /* Lighter border for modern look */
+    border-radius: 12px;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+/* Status styling for clarity */
+#status-text.online {
+    color: green;
+}
+
+#status-text.offline {
+    color: red;
+}
